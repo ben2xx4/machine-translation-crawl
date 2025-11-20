@@ -1,0 +1,5 @@
+feeds:
+  # Bắt đầu với 2 feed chắc chắn có bài mới
+  - "https://vnexpress.net/rss/tin-moi-nhat.rss"
+  - "https://tuoitre.vn/rss/tin-moi-nhat.rss"
+max_articles_per_feed: 300

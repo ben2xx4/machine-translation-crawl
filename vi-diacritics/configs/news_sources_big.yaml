@@ -1,0 +1,52 @@
+feeds:
+  # VnExpress
+  - "https://vnexpress.net/rss/tin-moi-nhat.rss"
+  - "https://vnexpress.net/rss/thoi-su.rss"
+  - "https://vnexpress.net/rss/the-gioi.rss"
+  - "https://vnexpress.net/rss/kinh-doanh.rss"
+  - "https://vnexpress.net/rss/giai-tri.rss"
+  - "https://vnexpress.net/rss/the-thao.rss"
+  - "https://vnexpress.net/rss/khoa-hoc.rss"
+  - "https://vnexpress.net/rss/suc-khoe.rss"
+  - "https://vnexpress.net/rss/so-hoa.rss"
+  - "https://vnexpress.net/rss/du-lich.rss"
+  - "https://vnexpress.net/rss/oto-xe-may.rss"
+  - "https://vnexpress.net/rss/phap-luat.rss"
+  - "https://vnexpress.net/rss/giao-duc.rss"
+
+  # Tuổi Trẻ
+  - "https://tuoitre.vn/rss/tin-moi-nhat.rss"
+  - "https://tuoitre.vn/rss/thoi-su.rss"
+  - "https://tuoitre.vn/rss/the-gioi.rss"
+  - "https://tuoitre.vn/rss/kinh-doanh.rss"
+  - "https://tuoitre.vn/rss/giai-tri.rss"
+  - "https://tuoitre.vn/rss/giao-duc.rss"
+  - "https://tuoitre.vn/rss/suc-khoe.rss"
+
+  # Thanh Niên
+  - "https://thanhnien.vn/rss/home.rss"
+  - "https://thanhnien.vn/rss/thoi-su.rss"
+  - "https://thanhnien.vn/rss/the-gioi.rss"
+  - "https://thanhnien.vn/rss/tai-chinh-kinh-doanh.rss"
+
+  # Việt Nam Net
+  - "https://vietnamnet.vn/rss/tin-moi-nong.rss"
+  - "https://vietnamnet.vn/rss/thoi-su.rss"
+  - "https://vietnamnet.vn/rss/kinh-doanh.rss"
+
+  # Dân Trí
+  - "https://dantri.com.vn/rss/tin-moi-nhat.rss"
+  - "https://dantri.com.vn/rss/the-gioi.rss"
+  - "https://dantri.com.vn/rss/kinh-doanh.rss"
+
+  # Zing News
+  - "https://zingnews.vn/rss/tin-moi.rss"
+  - "https://zingnews.vn/rss/thoi-su.rss"
+  - "https://zingnews.vn/rss/the-gioi.rss"
+  - "https://zingnews.vn/rss/kinh-doanh-tai-chinh.rss"
+
+  # VTV & VOV
+  - "https://vtv.vn/trang-chu.rss"
+  - "https://vov.vn/rss/tin-moi-nhat-1.rss"
+
+max_articles_per_feed: 300
